@@ -50342,5 +50342,324 @@
 "category": "U20 F 69",
 "sex": "F",
 "iwf": 127.02
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 1 Minimes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14609",
+"licence": "523497",
+"athlete": "PRIVEY Lucas",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/17280/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 41.05,
+"snatch_attempts": [
+10,
+11,
+13
+],
+"snatch": 24,
+"cj_attempts": [
+12,
+13,
+-15
+],
+"cj": 25,
+"total": 49,
+"series": "N.C.",
+"category": "U13 M 43",
+"sex": "M",
+"iwf": 104.26
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 1 Minimes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14609",
+"licence": "521282",
+"athlete": "PRIVEY Paul",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/17279/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 28.85,
+"snatch_attempts": [
+10,
+11,
+12
+],
+"snatch": 23,
+"cj_attempts": [
+13,
+-14,
+14
+],
+"cj": 27,
+"total": 50,
+"series": "N.C.",
+"category": "U10 M",
+"sex": "M",
+"iwf": 155.96
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 2 Femmes et Jeunes femmes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14610",
+"licence": "513370",
+"athlete": "LUBIN Darnley",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/15119/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 93.35,
+"snatch_attempts": [
+75,
+80,
+-85
+],
+"snatch": 80,
+"cj_attempts": [
+105,
+-113,
+-113
+],
+"cj": 105,
+"total": 185,
+"series": "HON",
+"category": "SEN F >86",
+"sex": "F",
+"iwf": 201.43
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 2 Femmes et Jeunes femmes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14610",
+"licence": "468837",
+"athlete": "STANDAERT Asia",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9618/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 49.35,
+"snatch_attempts": [
+55,
+-59,
+59
+],
+"snatch": 59,
+"cj_attempts": [
+70,
+-75,
+-75
+],
+"cj": 70,
+"total": 129,
+"series": "LIG",
+"category": "SEN F 53",
+"sex": "F",
+"iwf": 200.58
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 2 Femmes et Jeunes femmes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14610",
+"licence": "510647",
+"athlete": "VEYSSIÈRE Louise",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/15120/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 63.45,
+"snatch_attempts": [
+-43,
+44,
+47
+],
+"snatch": 47,
+"cj_attempts": [
+53,
+-56,
+-56
+],
+"cj": 53,
+"total": 100,
+"series": "PRO",
+"category": "U20 F 69",
+"sex": "F",
+"iwf": 130.7
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 3 Hommes et Jeunes hommes -60kg à -75kg + U20 -110kg",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14611",
+"licence": "446610",
+"athlete": "ARSIGNY Lucas",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/16846/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 71.15,
+"snatch_attempts": [
+92,
+-97,
+100
+],
+"snatch": 100,
+"cj_attempts": [
+110,
+120,
+-131
+],
+"cj": 120,
+"total": 220,
+"series": "LIG",
+"category": "SEN M 75",
+"sex": "M",
+"iwf": 301.32
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 3 Hommes et Jeunes hommes -60kg à -75kg + U20 -110kg",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14611",
+"licence": "492978",
+"athlete": "LAMLICHE Amine",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9574/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 103.25,
+"snatch_attempts": [
+-100,
+-104,
+104
+],
+"snatch": 104,
+"cj_attempts": [
+129,
+-139,
+139
+],
+"cj": 139,
+"total": 243,
+"series": "HON",
+"category": "U20 M 110",
+"sex": "M",
+"iwf": 275.09
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 3 Hommes et Jeunes hommes -60kg à -75kg + U20 -110kg",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14611",
+"licence": "489891",
+"athlete": "MAUMAIRE Loïc",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9644/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 103.15,
+"snatch_attempts": [
+105,
+110,
+115
+],
+"snatch": 115,
+"cj_attempts": [
+128,
+132,
+-135
+],
+"cj": 132,
+"total": 247,
+"series": "LIG",
+"category": "SEN M 110",
+"sex": "M",
+"iwf": 279.73
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 3 Hommes et Jeunes hommes -60kg à -75kg + U20 -110kg",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14611",
+"licence": "517489",
+"athlete": "SIKLI Noah",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/16243/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 60,
+"snatch_attempts": [
+62,
+65,
+-68
+],
+"snatch": 65,
+"cj_attempts": [
+80,
+84,
+87
+],
+"cj": 87,
+"total": 152,
+"series": "LIG",
+"category": "U20 M 60",
+"sex": "M",
+"iwf": 233.84
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 3 Hommes et Jeunes hommes -60kg à -75kg + U20 -110kg",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14611",
+"licence": "512510",
+"athlete": "TANDABANY Naren",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/15153/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 74.9,
+"snatch_attempts": [
+65,
+-70,
+-70
+],
+"snatch": 65,
+"cj_attempts": [
+80,
+-85,
+-85
+],
+"cj": 80,
+"total": 145,
+"series": "PRO",
+"category": "U20 M 75",
+"sex": "M",
+"iwf": 192.44
+},
+{
+"season": "2026/2027",
+"date": "2026-11-28",
+"competition": "IDF - Critérium National - Chaville - Plateau 4 Hommes -85kg à +110kg",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/competition/view/14612",
+"licence": "522036",
+"athlete": "MENDY Joffrey",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/17113/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 83.2,
+"snatch_attempts": [
+92,
+-97,
+-101
+],
+"snatch": 92,
+"cj_attempts": [
+110,
+120,
+-125
+],
+"cj": 120,
+"total": 212,
+"series": "PRO",
+"category": "SEN M 85",
+"sex": "M",
+"iwf": 265.2
 }
 ]
