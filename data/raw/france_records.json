@@ -854,7 +854,7 @@
 "sex": "M",
 "weight_class": "85 kg",
 "lift": "cj",
-"value": 145,
+"value": 155,
 "standard": false,
 "holder": "IAFRATE Adam",
 "holder_id": "8080"
@@ -864,7 +864,7 @@
 "sex": "M",
 "weight_class": "85 kg",
 "lift": "total",
-"value": 283,
+"value": 288,
 "standard": false,
 "holder": "IAFRATE Adam",
 "holder_id": "8080"
@@ -874,7 +874,7 @@
 "sex": "M",
 "weight_class": "95 kg",
 "lift": "snatch",
-"value": 125,
+"value": 127,
 "standard": false,
 "holder": "COTTE-GAUDIN Simon",
 "holder_id": "7754"
@@ -964,7 +964,7 @@
 "sex": "F",
 "weight_class": "45 kg",
 "lift": "snatch",
-"value": 52,
+"value": 53,
 "standard": false,
 "holder": "BARET Lola",
 "holder_id": "13615"
@@ -974,20 +974,20 @@
 "sex": "F",
 "weight_class": "45 kg",
 "lift": "cj",
-"value": 61,
+"value": 62,
 "standard": false,
-"holder": "DECRAENE Selenia",
-"holder_id": "9903"
+"holder": "BARET Lola",
+"holder_id": "13615"
 },
 {
 "age_cat": "U17",
 "sex": "F",
 "weight_class": "45 kg",
 "lift": "total",
-"value": 112,
+"value": 115,
 "standard": false,
-"holder": "DECRAENE Selenia",
-"holder_id": "9903"
+"holder": "BARET Lola",
+"holder_id": "13615"
 },
 {
 "age_cat": "U17",
@@ -1174,30 +1174,30 @@
 "sex": "F",
 "weight_class": "+77 kg",
 "lift": "snatch",
-"value": 70,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 75,
+"standard": false,
+"holder": "FORESTIER Lison",
+"holder_id": "10863"
 },
 {
 "age_cat": "U17",
 "sex": "F",
 "weight_class": "+77 kg",
 "lift": "cj",
-"value": 88,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 98,
+"standard": false,
+"holder": "FORESTIER Lison",
+"holder_id": "10863"
 },
 {
 "age_cat": "U17",
 "sex": "F",
 "weight_class": "+77 kg",
 "lift": "total",
-"value": 158,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 173,
+"standard": false,
+"holder": "FORESTIER Lison",
+"holder_id": "10863"
 },
 {
 "age_cat": "U17",
@@ -1304,50 +1304,50 @@
 "sex": "M",
 "weight_class": "70 kg",
 "lift": "cj",
-"value": 125,
+"value": 130,
 "standard": false,
-"holder": "GEIGER Aymeric",
-"holder_id": "7629"
+"holder": "ALCARAZ Thomas",
+"holder_id": "11293"
 },
 {
 "age_cat": "U17",
 "sex": "M",
 "weight_class": "70 kg",
 "lift": "total",
-"value": 216,
+"value": 230,
 "standard": false,
-"holder": "MUGNIERY-SIRIEX Louis",
-"holder_id": "9692"
+"holder": "ALCARAZ Thomas",
+"holder_id": "11293"
 },
 {
 "age_cat": "U17",
 "sex": "M",
 "weight_class": "75 kg",
 "lift": "snatch",
-"value": 102,
+"value": 105,
 "standard": false,
-"holder": "AOUNI Maxence",
-"holder_id": "7627"
+"holder": "IAFRATE Ismael",
+"holder_id": "8328"
 },
 {
 "age_cat": "U17",
 "sex": "M",
 "weight_class": "75 kg",
 "lift": "cj",
-"value": 125,
+"value": 130,
 "standard": false,
-"holder": "AOUNI Maxence",
-"holder_id": "7627"
+"holder": "IAFRATE Ismael",
+"holder_id": "8328"
 },
 {
 "age_cat": "U17",
 "sex": "M",
 "weight_class": "75 kg",
 "lift": "total",
-"value": 227,
+"value": 235,
 "standard": false,
-"holder": "AOUNI Maxence",
-"holder_id": "7627"
+"holder": "IAFRATE Ismael",
+"holder_id": "8328"
 },
 {
 "age_cat": "U17",
@@ -1384,7 +1384,7 @@
 "sex": "M",
 "weight_class": "95 kg",
 "lift": "snatch",
-"value": 120,
+"value": 121,
 "standard": false,
 "holder": "PASTOR Romain",
 "holder_id": "9756"
@@ -1394,7 +1394,7 @@
 "sex": "M",
 "weight_class": "95 kg",
 "lift": "cj",
-"value": 152,
+"value": 155,
 "standard": false,
 "holder": "PASTOR Romain",
 "holder_id": "9756"
@@ -1444,60 +1444,60 @@
 "sex": "F",
 "weight_class": "41 kg",
 "lift": "snatch",
-"value": 34,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 44,
+"standard": false,
+"holder": "SAUTRON Marion",
+"holder_id": "11948"
 },
 {
 "age_cat": "U15",
 "sex": "F",
 "weight_class": "41 kg",
 "lift": "cj",
-"value": 43,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 48,
+"standard": false,
+"holder": "SAUTRON Marion",
+"holder_id": "11948"
 },
 {
 "age_cat": "U15",
 "sex": "F",
 "weight_class": "41 kg",
 "lift": "total",
-"value": 77,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 92,
+"standard": false,
+"holder": "SAUTRON Marion",
+"holder_id": "11948"
 },
 {
 "age_cat": "U15",
 "sex": "F",
 "weight_class": "45 kg",
 "lift": "snatch",
-"value": 43,
+"value": 48,
 "standard": false,
-"holder": "AKOUH Assia",
-"holder_id": "14183"
+"holder": "ONEZIME Mya",
+"holder_id": "11894"
 },
 {
 "age_cat": "U15",
 "sex": "F",
 "weight_class": "45 kg",
 "lift": "cj",
-"value": 55,
+"value": 58,
 "standard": false,
-"holder": "AKOUH Assia",
-"holder_id": "14183"
+"holder": "ONEZIME Mya",
+"holder_id": "11894"
 },
 {
 "age_cat": "U15",
 "sex": "F",
 "weight_class": "45 kg",
 "lift": "total",
-"value": 98,
+"value": 103,
 "standard": false,
-"holder": "AKOUH Assia",
-"holder_id": "14183"
+"holder": "ONEZIME Mya",
+"holder_id": "11894"
 },
 {
 "age_cat": "U15",
@@ -1634,10 +1634,10 @@
 "sex": "F",
 "weight_class": "69 kg",
 "lift": "cj",
-"value": 90,
+"value": 7070,
 "standard": false,
-"holder": "COPPIN Ilona",
-"holder_id": "13664"
+"holder": "ST MART Kia",
+"holder_id": "8816"
 },
 {
 "age_cat": "U15",
@@ -1834,40 +1834,40 @@
 "sex": "M",
 "weight_class": "70 kg",
 "lift": "snatch",
-"value": 87,
+"value": 100,
 "standard": false,
-"holder": "ECKMANN Gael",
-"holder_id": "9759"
+"holder": "ALCARAZ Thomas",
+"holder_id": "11293"
 },
 {
 "age_cat": "U15",
 "sex": "M",
 "weight_class": "70 kg",
 "lift": "cj",
-"value": 104,
+"value": 130,
 "standard": false,
-"holder": "ECKMANN Gael",
-"holder_id": "9759"
+"holder": "ALCARAZ Thomas",
+"holder_id": "11293"
 },
 {
 "age_cat": "U15",
 "sex": "M",
 "weight_class": "70 kg",
 "lift": "total",
-"value": 191,
+"value": 230,
 "standard": false,
-"holder": "ECKMANN Gael",
-"holder_id": "9759"
+"holder": "ALCARAZ Thomas",
+"holder_id": "11293"
 },
 {
 "age_cat": "U15",
 "sex": "M",
 "weight_class": "75 kg",
 "lift": "snatch",
-"value": 77,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 79,
+"standard": false,
+"holder": "KUKRIC Mathis",
+"holder_id": "8984"
 },
 {
 "age_cat": "U15",
