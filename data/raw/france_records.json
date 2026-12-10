@@ -34,7 +34,7 @@
 "sex": "F",
 "weight_class": "53 kg",
 "lift": "snatch",
-"value": 80,
+"value": 84,
 "standard": false,
 "holder": "RIGAUD Garance",
 "holder_id": "8172"
@@ -44,7 +44,7 @@
 "sex": "F",
 "weight_class": "53 kg",
 "lift": "cj",
-"value": 104,
+"value": 105,
 "standard": false,
 "holder": "RIGAUD Garance",
 "holder_id": "8172"
@@ -54,7 +54,7 @@
 "sex": "F",
 "weight_class": "53 kg",
 "lift": "total",
-"value": 184,
+"value": 189,
 "standard": false,
 "holder": "RIGAUD Garance",
 "holder_id": "8172"
