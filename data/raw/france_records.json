@@ -244,7 +244,7 @@
 "sex": "M",
 "weight_class": "60 kg",
 "lift": "snatch",
-"value": 108,
+"value": 109,
 "standard": false,
 "holder": "DELAMOTTE Lukas",
 "holder_id": "7496"
@@ -794,7 +794,7 @@
 "sex": "M",
 "weight_class": "70 kg",
 "lift": "cj",
-"value": 140,
+"value": 135,
 "standard": false,
 "holder": "SIMARD--FERNANDES Mathis",
 "holder_id": "10880"
@@ -854,7 +854,7 @@
 "sex": "M",
 "weight_class": "85 kg",
 "lift": "cj",
-"value": 155,
+"value": 150,
 "standard": false,
 "holder": "IAFRATE Adam",
 "holder_id": "8080"
@@ -874,7 +874,7 @@
 "sex": "M",
 "weight_class": "95 kg",
 "lift": "snatch",
-"value": 127,
+"value": 125,
 "standard": false,
 "holder": "COTTE-GAUDIN Simon",
 "holder_id": "7754"
@@ -1394,7 +1394,7 @@
 "sex": "M",
 "weight_class": "95 kg",
 "lift": "cj",
-"value": 155,
+"value": 152,
 "standard": false,
 "holder": "PASTOR Romain",
 "holder_id": "9756"
@@ -1664,7 +1664,7 @@
 "sex": "F",
 "weight_class": "+69 kg",
 "lift": "cj",
-"value": 82,
+"value": 81,
 "standard": false,
 "holder": "FONTENELLE Chloe",
 "holder_id": "7863"
@@ -1885,9 +1885,9 @@
 "weight_class": "75 kg",
 "lift": "total",
 "value": 174,
-"standard": true,
-"holder": null,
-"holder_id": null
+"standard": false,
+"holder": "KUKRIC Mathis",
+"holder_id": "8984"
 },
 {
 "age_cat": "U15",
