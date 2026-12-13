@@ -4,30 +4,30 @@
 "sex": "F",
 "weight_class": "49 kg",
 "lift": "snatch",
-"value": 63,
+"value": 69,
 "standard": false,
-"holder": "BIZEAU Alexine",
-"holder_id": "7806"
+"holder": "STRZYKALA Mara",
+"holder_id": "13132"
 },
 {
 "age_cat": "Senior",
 "sex": "F",
 "weight_class": "49 kg",
 "lift": "cj",
-"value": 80,
+"value": 90,
 "standard": false,
-"holder": "THIERRY Charlotte",
-"holder_id": "8191"
+"holder": "STRZYKALA Mara",
+"holder_id": "13132"
 },
 {
 "age_cat": "Senior",
 "sex": "F",
 "weight_class": "49 kg",
 "lift": "total",
-"value": 142,
+"value": 159,
 "standard": false,
-"holder": "THIERRY Charlotte",
-"holder_id": "8191"
+"holder": "STRZYKALA Mara",
+"holder_id": "13132"
 },
 {
 "age_cat": "Senior",
@@ -154,7 +154,7 @@
 "sex": "F",
 "weight_class": "77 kg",
 "lift": "snatch",
-"value": 95,
+"value": 96,
 "standard": false,
 "holder": "ASSAH Morgane",
 "holder_id": "9630"
@@ -224,10 +224,10 @@
 "sex": "F",
 "weight_class": "+86 kg",
 "lift": "cj",
-"value": 112,
-"standard": true,
-"holder": null,
-"holder_id": null
+"value": 113,
+"standard": false,
+"holder": "LUBIN Darnley",
+"holder_id": "15119"
 },
 {
 "age_cat": "Senior",
@@ -1364,7 +1364,7 @@
 "sex": "M",
 "weight_class": "85 kg",
 "lift": "cj",
-"value": 125,
+"value": 126,
 "standard": false,
 "holder": "ALLAYS RAMACKERS Enguerrand",
 "holder_id": "8209"
@@ -1894,7 +1894,7 @@
 "sex": "M",
 "weight_class": "85 kg",
 "lift": "snatch",
-"value": 103,
+"value": 104,
 "standard": false,
 "holder": "ALLAYS RAMACKERS Enguerrand",
 "holder_id": "8209"
@@ -1904,7 +1904,7 @@
 "sex": "M",
 "weight_class": "85 kg",
 "lift": "cj",
-"value": 125,
+"value": 126,
 "standard": false,
 "holder": "ALLAYS RAMACKERS Enguerrand",
 "holder_id": "8209"

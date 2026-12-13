@@ -50661,5 +50661,440 @@
 "category": "SEN M 85",
 "sex": "M",
 "iwf": 265.2
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - NAT 2 - Chelles - HCVM CHELLES - REBIRTH BARBELL - CP 95",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14771",
+"licence": "475707",
+"athlete": "AURAT Faustine",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/7452/10",
+"club": "HFC CP95 CERGY",
+"nat": "FR",
+"bw": 83.25,
+"snatch_attempts": [
+66,
+70,
+-75
+],
+"snatch": 70,
+"cj_attempts": [
+86,
+-92,
+95
+],
+"cj": 95,
+"total": 165,
+"series": "LIG",
+"category": "SEN F 86",
+"sex": "F",
+"iwf": 187.65
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - NAT 2 - Chelles - HCVM CHELLES - REBIRTH BARBELL - CP 95",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14771",
+"licence": "512985",
+"athlete": "DUDICOURT Marie",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/15162/10",
+"club": "HFC CP95 CERGY",
+"nat": "FR",
+"bw": 61.3,
+"snatch_attempts": [
+42,
+44,
+46
+],
+"snatch": 46,
+"cj_attempts": [
+52,
+-55,
+55
+],
+"cj": 55,
+"total": 101,
+"series": "DPT",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 134.84
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - NAT 2 - Chelles - HCVM CHELLES - REBIRTH BARBELL - CP 95",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14771",
+"licence": "467291",
+"athlete": "LOURIAIS Camille",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/7454/10",
+"club": "HFC CP95 CERGY",
+"nat": "FR",
+"bw": 72.05,
+"snatch_attempts": [
+67,
+71,
+75
+],
+"snatch": 75,
+"cj_attempts": [
+85,
+89,
+93
+],
+"cj": 93,
+"total": 168,
+"series": "HON",
+"category": "SEN F 77",
+"sex": "F",
+"iwf": 204.45
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - NAT 2 - Chelles - HCVM CHELLES - REBIRTH BARBELL - CP 95",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14771",
+"licence": "466286",
+"athlete": "LOURIAIS Louise",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/7453/10",
+"club": "HFC CP95 CERGY",
+"nat": "FR",
+"bw": 68.9,
+"snatch_attempts": [
+58,
+62,
+65
+],
+"snatch": 65,
+"cj_attempts": [
+75,
+80,
+85
+],
+"cj": 85,
+"total": 150,
+"series": "LIG",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 186.95
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - NAT 2 - Chelles - HCVM CHELLES - REBIRTH BARBELL - CP 95",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14771",
+"licence": "434929",
+"athlete": "PERVIER-GUILBAUD Manon",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/7455/10",
+"club": "HFC CP95 CERGY",
+"nat": "FR",
+"bw": 63.5,
+"snatch_attempts": [
+67,
+72,
+-75
+],
+"snatch": 72,
+"cj_attempts": [
+80,
+-84,
+-86
+],
+"cj": 80,
+"total": 152,
+"series": "LIG",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 198.57
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14755",
+"licence": "500101",
+"athlete": "BARTON Erin",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/12729/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "GB",
+"bw": 70.45,
+"snatch_attempts": [
+91,
+94,
+96
+],
+"snatch": 96,
+"cj_attempts": [
+-116,
+116,
+122
+],
+"cj": 122,
+"total": 218,
+"series": "NAT",
+"category": "SEN F 77",
+"sex": "F",
+"iwf": 268.45
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14756",
+"licence": "108218",
+"athlete": "COLIN Thomas",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/8279/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 80.75,
+"snatch_attempts": [
+120,
+-124,
+-124
+],
+"snatch": 120,
+"cj_attempts": [
+135,
+-144,
+-145
+],
+"cj": 135,
+"total": 255,
+"series": "HON",
+"category": "SEN M 85",
+"sex": "M",
+"iwf": 324.18
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14756",
+"licence": "246713",
+"athlete": "COLOMBO Ludwig",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/7405/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 84.35,
+"snatch_attempts": [
+125,
+129,
+-132
+],
+"snatch": 129,
+"cj_attempts": [
+145,
+150,
+-155
+],
+"cj": 150,
+"total": 279,
+"series": "NAT",
+"category": "SEN M 85",
+"sex": "M",
+"iwf": 346.5
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14756",
+"licence": "466148",
+"athlete": "GONZALEZ AYUSO Javier",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/11632/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "ES",
+"bw": 88.55,
+"snatch_attempts": [
+135,
+142,
+-147
+],
+"snatch": 142,
+"cj_attempts": [
+170,
+180,
+190
+],
+"cj": 190,
+"total": 332,
+"series": "NAT",
+"category": "SEN M 95",
+"sex": "M",
+"iwf": 402.3
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14756",
+"licence": "402059",
+"athlete": "GRAVOIS Ugo",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/8289/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 85.55,
+"snatch_attempts": [
+110,
+114,
+-116
+],
+"snatch": 114,
+"cj_attempts": [
+136,
+-143,
+145
+],
+"cj": 145,
+"total": 259,
+"series": "LIG",
+"category": "SEN M 95",
+"sex": "M",
+"iwf": 319.32
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14755",
+"licence": "491574",
+"athlete": "HERNEQUET Océane",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/11686/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 65.35,
+"snatch_attempts": [
+-65,
+65,
+-68
+],
+"snatch": 65,
+"cj_attempts": [
+85,
+89,
+92
+],
+"cj": 92,
+"total": 157,
+"series": "LIG",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 201.63
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14755",
+"licence": "513370",
+"athlete": "LUBIN Darnley",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/15119/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 93.85,
+"snatch_attempts": [
+76,
+80,
+83
+],
+"snatch": 83,
+"cj_attempts": [
+105,
+110,
+113
+],
+"cj": 113,
+"total": 196,
+"series": "HON",
+"category": "SEN F >86",
+"sex": "F",
+"iwf": 213.02
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14756",
+"licence": "446086",
+"athlete": "PONTET Mathias",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/12217/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 94.35,
+"snatch_attempts": [
+125,
+130,
+-133
+],
+"snatch": 130,
+"cj_attempts": [
+160,
+170,
+-180
+],
+"cj": 170,
+"total": 300,
+"series": "NAT",
+"category": "SEN M 95",
+"sex": "M",
+"iwf": 352.82
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14755",
+"licence": "444381",
+"athlete": "RICHEVAUX Jade",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9619/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 58.15,
+"snatch_attempts": [
+-60,
+60,
+-63
+],
+"snatch": 60,
+"cj_attempts": [
+77,
+-80,
+-80
+],
+"cj": 77,
+"total": 137,
+"series": "HON",
+"category": "U20 F 61",
+"sex": "F",
+"iwf": 189.26
+},
+{
+"season": "2026/2027",
+"date": "2026-12-12",
+"competition": "IDF - TOP 9 - Saint maur des fosses - TOUR 3 NEUILLY FRANCONVILLE SAINT MAUR",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14755",
+"licence": "438963",
+"athlete": "RICO Shizuka",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9693/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 56.95,
+"snatch_attempts": [
+67,
+70,
+-73
+],
+"snatch": 70,
+"cj_attempts": [
+85,
+90,
+93
+],
+"cj": 93,
+"total": 163,
+"series": "NAT",
+"category": "SEN F 57",
+"sex": "F",
+"iwf": 228.35
 }
 ]
