@@ -634,7 +634,7 @@
 "sex": "F",
 "weight_class": "77 kg",
 "lift": "snatch",
-"value": 91,
+"value": 94,
 "standard": false,
 "holder": "IAFRATE Sara",
 "holder_id": "11201"
@@ -854,7 +854,7 @@
 "sex": "M",
 "weight_class": "85 kg",
 "lift": "cj",
-"value": 150,
+"value": 155,
 "standard": false,
 "holder": "IAFRATE Adam",
 "holder_id": "8080"
@@ -1334,7 +1334,7 @@
 "sex": "M",
 "weight_class": "75 kg",
 "lift": "cj",
-"value": 130,
+"value": 131,
 "standard": false,
 "holder": "IAFRATE Ismael",
 "holder_id": "8328"
