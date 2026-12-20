@@ -51096,5 +51096,411 @@
 "category": "SEN F 57",
 "sex": "F",
 "iwf": 228.35
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 FEMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14850",
+"licence": "499333",
+"athlete": "BELLANGER Marion",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/12498/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 55.35,
+"snatch_attempts": [
+46,
+-49,
+-49
+],
+"snatch": 46,
+"cj_attempts": [
+55,
+-58,
+58
+],
+"cj": 58,
+"total": 104,
+"series": "DPT",
+"category": "SEN F 57",
+"sex": "F",
+"iwf": 148.58
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 FEMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14850",
+"licence": "502338",
+"athlete": "BOURROUILH Anne-laure",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/14149/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 64.45,
+"snatch_attempts": [
+53,
+57,
+-60
+],
+"snatch": 57,
+"cj_attempts": [
+63,
+67,
+-70
+],
+"cj": 67,
+"total": 124,
+"series": "PRO",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 160.56
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 FEMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14850",
+"licence": "501496",
+"athlete": "LOISNARD Alissia",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/12960/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 66.15,
+"snatch_attempts": [
+67,
+-70,
+72
+],
+"snatch": 72,
+"cj_attempts": [
+-78,
+78,
+81
+],
+"cj": 81,
+"total": 153,
+"series": "LIG",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 195.11
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 FEMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14850",
+"licence": "502625",
+"athlete": "PELLETIER Jade",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/12981/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 68.25,
+"snatch_attempts": [
+-57,
+57,
+61
+],
+"snatch": 61,
+"cj_attempts": [
+75,
+-79,
+-82
+],
+"cj": 75,
+"total": 136,
+"series": "PRO",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 170.39
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 FEMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14850",
+"licence": "413530",
+"athlete": "PRIM Melanie",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9616/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 78.05,
+"snatch_attempts": [
+57,
+61,
+-65
+],
+"snatch": 61,
+"cj_attempts": [
+67,
+-70,
+70
+],
+"cj": 70,
+"total": 131,
+"series": "PRO",
+"category": "SEN F 86",
+"sex": "F",
+"iwf": 153.28
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 HOMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14849",
+"licence": "492978",
+"athlete": "LAMLICHE Amine",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9574/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 103.65,
+"snatch_attempts": [
+95,
+100,
+105
+],
+"snatch": 105,
+"cj_attempts": [
+-130,
+130,
+-140
+],
+"cj": 130,
+"total": 235,
+"series": "LIG",
+"category": "U20 M 110",
+"sex": "M",
+"iwf": 265.63
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 HOMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14849",
+"licence": "489891",
+"athlete": "MAUMAIRE Loïc",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9644/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 102.05,
+"snatch_attempts": [
+-105,
+105,
+-110
+],
+"snatch": 105,
+"cj_attempts": [
+120,
+127,
+-133
+],
+"cj": 127,
+"total": 232,
+"series": "PRO",
+"category": "SEN M 110",
+"sex": "M",
+"iwf": 263.87
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 HOMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14849",
+"licence": "456142",
+"athlete": "MBENGA HARDOROCK Kylian emmanuel",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9573/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 71.55,
+"snatch_attempts": [
+80,
+85,
+90
+],
+"snatch": 90,
+"cj_attempts": [
+100,
+105,
+-110
+],
+"cj": 105,
+"total": 195,
+"series": "LIG",
+"category": "U20 M 75",
+"sex": "M",
+"iwf": 266.14
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 HOMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14849",
+"licence": "235941",
+"athlete": "MICHELET Nicolas",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/15118/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 72.55,
+"snatch_attempts": [
+90,
+96,
+99
+],
+"snatch": 99,
+"cj_attempts": [
+-110,
+110,
+115
+],
+"cj": 115,
+"total": 214,
+"series": "LIG",
+"category": "SEN M 75",
+"sex": "M",
+"iwf": 289.57
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 HOMMES",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14849",
+"licence": "517489",
+"athlete": "SIKLI Noah",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/16243/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 60.05,
+"snatch_attempts": [
+-62,
+64,
+-67
+],
+"snatch": 64,
+"cj_attempts": [
+82,
+85,
+-88
+],
+"cj": 85,
+"total": 149,
+"series": "PRO",
+"category": "U20 M 65",
+"sex": "M",
+"iwf": 229.09
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 mixtes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14851",
+"licence": "511607",
+"athlete": "CHENAIS Ruben",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/15367/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 68.45,
+"snatch_attempts": [
+62,
+66,
+70
+],
+"snatch": 70,
+"cj_attempts": [
+77,
+81,
+-85
+],
+"cj": 81,
+"total": 151,
+"series": "DPT",
+"category": "SEN M 70",
+"sex": "M",
+"iwf": 212
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 mixtes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14851",
+"licence": "497926",
+"athlete": "GHILBERT Lisa",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/12154/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 61.45,
+"snatch_attempts": [
+0,
+0,
+0
+],
+"snatch": 0,
+"cj_attempts": [
+0,
+0,
+0
+],
+"cj": 0,
+"total": 0,
+"series": "N.C.",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 0
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 mixtes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14851",
+"licence": "505895",
+"athlete": "SOYEZ Marion",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/13833/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 67.65,
+"snatch_attempts": [
+47,
+51,
+-53
+],
+"snatch": 51,
+"cj_attempts": [
+57,
+62,
+65
+],
+"cj": 65,
+"total": 116,
+"series": "DPT",
+"category": "SEN F 69",
+"sex": "F",
+"iwf": 146.05
+},
+{
+"season": "2026/2027",
+"date": "2026-12-19",
+"competition": "IDF - REG 1 - Paris 13ème - 3ème tour REGIONALE 1 mixtes",
+"competition_url": "https://scoresheet.ffhaltero.fr/scoresheet/team/competition/view/14851",
+"licence": "434369",
+"athlete": "TAHRAT Dylan",
+"athlete_url": "https://scoresheet.ffhaltero.fr/scoresheet/search/9642/10",
+"club": "AFHMA FRANCONVILLE",
+"nat": "FR",
+"bw": 118.75,
+"snatch_attempts": [
+95,
+-100,
+-100
+],
+"snatch": 95,
+"cj_attempts": [
+-122,
+122,
+0
+],
+"cj": 122,
+"total": 217,
+"series": "PRO",
+"category": "SEN M >110",
+"sex": "M",
+"iwf": 233.9
 }
 ]
